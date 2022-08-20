@@ -13,3 +13,17 @@ Welcome to the Azuma_app wiki!
     - アクセスログ
   - /var/log/nginx/error.log
     - エラーログ
+
+## uwsgiのインストール手順
+
+### 前提
+
+- Python3系がインストールされていること
+
+### 手順
+
+```bash
+apt-get install build-essential
+apt-get install python-dev
+pip install https://projects.unbit.it/downloads/uwsgi-lts.tar.gz
+```
